@@ -23,8 +23,8 @@ class UsersRepository {
     return this.repository.findOneBy({ id });
   }
 
-  async deleteUserById(id: string): Promise<void>{
-    await this.repository.delete(id)
+  async deleteUserById(id: string): Promise<void> {
+    await this.repository.delete(id);
   }
 }
 

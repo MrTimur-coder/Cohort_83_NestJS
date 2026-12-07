@@ -11,8 +11,8 @@ class Policy {
   holder: User;
   @ManyToOne((): typeof User => User)
   agent: User;
-  @Column({ name: 'coverage_in_cent' })
-  coverageInCent: number;
+  @Column()
+  coverage: number;
   @Column({ name: 'issued_at' })
   issuedAt: Date;
   @Column({ name: 'expires_at' })
